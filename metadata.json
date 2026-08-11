@@ -1,0 +1,6 @@
+{
+  "name": "Hero Trader",
+  "description": "An advanced Indian market financial & timeseries forecasting studio equipped with deep regime tracking, news NLP sentiment filters, and transformer/LSTM predictive engines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
